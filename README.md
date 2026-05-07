@@ -148,6 +148,3 @@ np.random.seed(42)
 - Scikit-learn documentation: https://scikit-learn.org
 - XGBoost documentation: https://xgboost.readthedocs.io
 - Chawla, N.V. et al. (2002). *SMOTE: Synthetic Minority Over-sampling Technique*. JAIR.
-# Diabetes-ML-Project
-# Diabetes-ML-Project
-# Diabetes-ML-Project
