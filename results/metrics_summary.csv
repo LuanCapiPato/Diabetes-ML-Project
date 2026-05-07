@@ -1,0 +1,13 @@
+Modelo,Configuração,Acurácia,Precisão,Recall,Label
+RF + SMOTE,threshold 0.30,0.6688,0.5208,0.9091,RF + SMOTE — threshold 0.30
+RF otimizado,threshold 0.30,0.7013,0.5556,0.8182,RF otimizado — threshold 0.30
+RF + SMOTE,threshold padrão,0.7597,0.6286,0.8,RF + SMOTE — threshold padrão
+MLP,threshold 0.30,0.7208,0.5769,0.8182,MLP — threshold 0.30
+Random Forest,base,0.7468,0.6481,0.6364,Random Forest — base
+XGBoost,threshold padrão,0.7273,0.6102,0.6545,XGBoost — threshold padrão
+MLP,threshold padrão,0.7727,0.6786,0.6909,MLP — threshold padrão
+Logística,threshold 0.30,0.6883,0.5455,0.7636,Logística — threshold 0.30
+XGBoost,threshold 0.45,0.7078,0.5781,0.6727,XGBoost — threshold 0.45
+RF otimizado,threshold padrão,0.7338,0.625,0.6364,RF otimizado — threshold padrão
+Logística,threshold 0.40,0.7143,0.5846,0.6909,Logística — threshold 0.40
+Logística,threshold padrão (0.5),0.7468,0.6379,0.6727,Logística — threshold padrão (0.5)
